@@ -1,0 +1,6 @@
+fold,train_rows,train_legitimate,train_phishing,test_rows,test_legitimate,test_phishing,train_groups,test_groups,overlapping_groups,vocabulary_size,tfidf_fit_ms,tfidf_transform_ms,test_rows_with_no_features
+1,1529,744,785,371,179,192,42,10,0,2897,48.6187,12.4423,0
+2,1528,742,786,372,181,191,42,10,0,2863,58.0296,12.9064,0
+3,1506,745,761,394,178,216,41,11,0,2824,61.0117,21.6848,0
+4,1505,718,787,395,205,190,41,11,0,2814,83.8582,21.4273,0
+5,1532,743,789,368,180,188,42,10,0,2809,76.9107,17.0371,0

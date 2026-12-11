@@ -1,0 +1,110 @@
+{
+  "started_at_utc": "2026-11-29T16:05:01.202647+00:00",
+  "dataset": {
+    "name": "SpaPhish v5",
+    "url": "https://data.mendeley.com/datasets/hz2d6gz7pc/5",
+    "doi": "10.17632/hz2d6gz7pc.5",
+    "license": "CC BY 4.0",
+    "language": "Spanish",
+    "filename": "spaphish_v5_sanitized.csv",
+    "sha256": "b64d4120f11de43bed48a18b668e0cbd455dde743a3b9923de98836e050ac972",
+    "input_rows": 1395,
+    "input_class_counts": {
+      "0": 664,
+      "1": 731
+    },
+    "dropped_invalid_label": 0,
+    "dropped_empty_text": 0,
+    "dropped_conflicting_rows": 0,
+    "dropped_duplicate_rows": 62,
+    "cleaned_rows": 1333,
+    "cleaned_class_counts": {
+      "0": 663,
+      "1": 670
+    }
+  },
+  "split": {
+    "test_fraction": 0.2,
+    "random_state": 42,
+    "stratified": true,
+    "train_class_counts": {
+      "0": 530,
+      "1": 536
+    },
+    "test_class_counts": {
+      "0": 133,
+      "1": 134
+    }
+  },
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_features": 40000,
+    "sublinear_tf": true,
+    "vocabulary_size": 23994,
+    "train_fit_transform_ms": 351.7913,
+    "test_transform_ms": 50.8687
+  },
+  "overlap_audit": {
+    "cosine_threshold": 0.9,
+    "test_rows_at_or_above_threshold": 62,
+    "test_rows_with_no_features": 1
+  },
+  "timing": {
+    "prediction_batch_repeats": 25,
+    "numerical_thread_limit": 1
+  },
+  "models": {
+    "naive_bayes": {
+      "alpha": 1.0,
+      "class_prior": null,
+      "fit_prior": true,
+      "force_alpha": true
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "linear_svc": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 5000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    }
+  },
+  "environment": {
+    "python": "3.13.2",
+    "platform": "Windows 11 AMD64",
+    "packages": {
+      "pandas": "3.1.1",
+      "numpy": "2.5.5",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2"
+    }
+  }
+}

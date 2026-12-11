@@ -1,0 +1,127 @@
+{
+  "started_at_utc": "2026-11-29T16:45:52.981233+00:00",
+  "dataset": {
+    "name": "SpaPhish v5",
+    "url": "https://data.mendeley.com/datasets/hz2d6gz7pc/5",
+    "doi": "10.17632/hz2d6gz7pc.5",
+    "license": "CC BY 4.0",
+    "language": "Spanish",
+    "filename": "spaphish_v5_sanitized.csv",
+    "sha256": "b64d4120f11de43bed48a18b668e0cbd455dde743a3b9923de98836e050ac972",
+    "input_rows": 1395,
+    "input_class_counts": {
+      "0": 664,
+      "1": 731
+    },
+    "dropped_invalid_label": 0,
+    "dropped_empty_text": 0,
+    "dropped_conflicting_rows": 0,
+    "dropped_duplicate_rows": 62,
+    "cleaned_rows": 1333,
+    "cleaned_class_counts": {
+      "0": 663,
+      "1": 670
+    }
+  },
+  "grouping": {
+    "threshold": 0.75,
+    "word_shingle_length": 3,
+    "matching_pairs": 1304,
+    "groups": 1083,
+    "multi_email_groups": 93,
+    "emails_in_multi_email_groups": 343,
+    "largest_group": 37,
+    "mixed_label_groups": 0
+  },
+  "split": {
+    "strategy": "StratifiedGroupKFold",
+    "folds": 5,
+    "reference_fold": 1,
+    "random_state": 42,
+    "shuffle": true,
+    "train_class_counts": {
+      "0": 530,
+      "1": 536
+    },
+    "test_class_counts": {
+      "0": 133,
+      "1": 134
+    },
+    "overlapping_groups": 0
+  },
+  "tfidf": {
+    "vocabulary_size": 24442,
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "float64",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": false,
+    "max_df": 1.0,
+    "max_features": 40000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "timing": {
+    "prediction_batch_repeats": 25,
+    "numerical_thread_limit": 1
+  },
+  "models": {
+    "naive_bayes": {
+      "alpha": 1.0,
+      "class_prior": null,
+      "fit_prior": true,
+      "force_alpha": true
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "linear_svc": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 5000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    }
+  },
+  "baseline_audit": {
+    "run_id": "20261129T160501Z-9ff9db7b",
+    "original_test_rows": 267,
+    "groups_crossing_original_split": 34,
+    "original_test_rows_in_crossing_groups": 57
+  }
+}

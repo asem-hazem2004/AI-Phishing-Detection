@@ -1,0 +1,4 @@
+# Preserve the exact bytes of the archived measurements and verified metadata.
+/results/** -text
+/dataset/english_validation_v3_metadata.json -text
+/dataset/spaphish_v5_redacted_subjects.json -text

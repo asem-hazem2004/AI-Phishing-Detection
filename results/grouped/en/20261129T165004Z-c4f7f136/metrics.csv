@@ -1,0 +1,4 @@
+model_id,model,accuracy,precision,recall,f1,tn,fp,fn,tp,train_ms,predict_ms
+naive_bayes,Multinomial Naive Bayes,0.9946091644204852,0.9896907216494846,1.0,0.9948186528497409,177,2,0,192,16.4346,0.1581
+logistic_regression,Logistic Regression,1.0,1.0,1.0,1.0,179,0,0,192,6.7331,0.1666
+linear_svc,Linear SVM (LinearSVC),1.0,1.0,1.0,1.0,179,0,0,192,8.7918,0.1528

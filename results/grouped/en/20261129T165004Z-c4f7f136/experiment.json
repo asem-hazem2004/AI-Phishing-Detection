@@ -1,0 +1,154 @@
+{
+  "started_at_utc": "2026-11-29T16:50:04.173830+00:00",
+  "dataset": {
+    "name": "Phishing Validation Emails v3",
+    "doi": "10.5281/zenodo.23954793",
+    "url": "https://zenodo.org/records/23954793",
+    "license": "CC BY 4.0",
+    "data_type": "synthetic",
+    "release_files": {
+      "Phishing_validation_emails_v3.csv": {
+        "bytes": 378741,
+        "md5": "7047687b5a0040907f40b8728cfd3d68",
+        "sha256": "d09536161bc6d0e94c98f6c9bb24c0c2898ba94bf28eed8f89367297276eb320"
+      },
+      "phishing_v3_metadata.csv": {
+        "bytes": 119412,
+        "md5": "3b79f7817d7f9f631032689c506b3414",
+        "sha256": "f1c10cd1dce580c7877ca450a2069007c561781b8d408da07ccd756f07a16732"
+      }
+    },
+    "csv_bytes": 288618,
+    "csv_sha256": "bd37d7668a8aa18717ec559da484f0a1a6f4566f9e68a04639dfafc7da245e7c",
+    "release_rows": 2000,
+    "release_class_counts": {
+      "0": 1000,
+      "1": 1000
+    },
+    "excluded_original_rows": 100,
+    "excluded_original_class_counts": {
+      "0": 77,
+      "1": 23
+    },
+    "sample_rows": 1900,
+    "sample_class_counts": {
+      "0": 923,
+      "1": 977
+    },
+    "source_template_count": 52,
+    "source_family_count": 52,
+    "language": "English",
+    "filename": "english_validation_v3_sanitized.csv",
+    "sha256": "bd37d7668a8aa18717ec559da484f0a1a6f4566f9e68a04639dfafc7da245e7c",
+    "input_rows": 1900,
+    "input_class_counts": {
+      "0": 923,
+      "1": 977
+    },
+    "dropped_invalid_label": 0,
+    "dropped_empty_text": 0,
+    "dropped_conflicting_rows": 0,
+    "dropped_duplicate_rows": 0,
+    "cleaned_rows": 1900,
+    "cleaned_class_counts": {
+      "0": 923,
+      "1": 977
+    }
+  },
+  "grouping": {
+    "threshold": 0.75,
+    "word_shingle_length": 3,
+    "matching_pairs": 241,
+    "groups": 52,
+    "multi_email_groups": 52,
+    "source_families": 52,
+    "emails_in_multi_email_groups": 1900,
+    "largest_group": 53,
+    "mixed_label_groups": 0
+  },
+  "split": {
+    "strategy": "StratifiedGroupKFold",
+    "folds": 5,
+    "reference_fold": 1,
+    "random_state": 42,
+    "shuffle": true,
+    "train_class_counts": {
+      "0": 744,
+      "1": 785
+    },
+    "test_class_counts": {
+      "0": 179,
+      "1": 192
+    },
+    "overlapping_groups": 0
+  },
+  "tfidf": {
+    "vocabulary_size": 2897,
+    "analyzer": "word",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "float64",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": false,
+    "max_df": 1.0,
+    "max_features": 40000,
+    "min_df": 2,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "timing": {
+    "prediction_batch_repeats": 25,
+    "numerical_thread_limit": 1
+  },
+  "models": {
+    "naive_bayes": {
+      "alpha": 1.0,
+      "class_prior": null,
+      "fit_prior": true,
+      "force_alpha": true
+    },
+    "logistic_regression": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "linear_svc": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": "auto",
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "loss": "squared_hinge",
+      "max_iter": 5000,
+      "multi_class": "ovr",
+      "penalty": "l2",
+      "random_state": 42,
+      "tol": 0.0001,
+      "verbose": 0
+    }
+  }
+}
